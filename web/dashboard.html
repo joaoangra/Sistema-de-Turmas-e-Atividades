@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Sistema de Turmas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="header">
+                <div class="user-info">
+                    Bem-vindo, <strong id="professorNome"></strong>
+                </div>
+                <button id="logoutBtn" class="btn btn-danger">Sair do Sistema</button>
+            </div>
+
+            <h2>Minhas Turmas</h2>
+
+            <div class="actions">
+                <button id="cadastrarTurmaBtn" class="btn btn-secondary">Cadastrar Nova Turma</button>
+            </div>
+
+            <div id="turmasList" class="turmas-list"></div>
+        </div>
+    </div>
+
+    <!-- Modal para cadastrar turma -->
+    <div id="cadastrarTurmaModal" class="modal">
+        <div class="modal-content">
+            <h3>Cadastrar Nova Turma</h3>
+            <form id="cadastrarTurmaForm">
+                <div class="form-group">
+                    <label for="nomeTurma">Nome da Turma:</label>
+                    <input type="text" id="nomeTurma" name="nomeTurma" required>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" id="cancelarCadastroBtn" class="btn btn-back">Cancelar</button>
+                    <button type="submit" class="btn btn-secondary">Cadastrar</button>
+                </div>
+            </form>
+            <div id="cadastroMessage" class="success-message"></div>
+        </div>
+    </div>
+
+    <!-- Modal para confirmar exclusão -->
+    <div id="confirmarExclusaoModal" class="modal">
+        <div class="modal-content">
+            <h3>Confirmar Exclusão</h3>
+            <p>Você realmente deseja excluir esta turma?</p>
+            <div id="exclusaoMessage" class="error-message"></div>
+            <div class="modal-actions">
+                <button type="button" id="cancelarExclusaoBtn" class="btn btn-back">Cancelar</button>
+                <button type="button" id="confirmarExclusaoBtn" class="btn btn-danger">Excluir</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
+

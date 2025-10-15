@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades - Sistema de Turmas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="header">
+                <div class="user-info">
+                    Bem-vindo, <strong id="professorNome"></strong>
+                </div>
+                <button id="logoutBtn" class="btn btn-danger">Sair do Sistema</button>
+            </div>
+
+            <h2>Atividades da Turma: <span id="turmaNome"></span></h2>
+
+            <div class="actions">
+                <button id="voltarBtn" class="btn btn-back">Voltar</button>
+                <button id="cadastrarAtividadeBtn" class="btn btn-secondary">Cadastrar Nova Atividade</button>
+            </div>
+
+            <div id="atividadesList" class="atividades-list"></div>
+        </div>
+    </div>
+
+    <!-- Modal para cadastrar atividade -->
+    <div id="cadastrarAtividadeModal" class="modal">
+        <div class="modal-content">
+            <h3>Cadastrar Nova Atividade</h3>
+            <form id="cadastrarAtividadeForm">
+                <div class="form-group">
+                    <label for="descricaoAtividade">Descrição da Atividade:</label>
+                    <input type="text" id="descricaoAtividade" name="descricaoAtividade" required>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" id="cancelarCadastroAtividadeBtn" class="btn btn-back">Cancelar</button>
+                    <button type="submit" class="btn btn-secondary">Cadastrar</button>
+                </div>
+            </form>
+            <div id="cadastroAtividadeMessage" class="success-message"></div>
+        </div>
+    </div>
+
+    <script src="atividades.js"></script>
+</body>
+</html>
+
